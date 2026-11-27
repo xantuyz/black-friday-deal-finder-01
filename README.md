@@ -1,5 +1,9 @@
 # DealHound — Real Black Friday Deals 2026
 
+[![make.fun · black-friday-deal-finder-01](https://make.fun/badge/black-friday-deal-finder-01.svg)](https://make.fun/bounty/black-friday-deal-finder-01?utm_source=github&utm_medium=readme&utm_campaign=black-friday-deal-finder-01)
+[![rank](https://make.fun/badge/black-friday-deal-finder-01/xantuyz/black-friday-deal-finder-01/rank.svg)](https://make.fun/bounty/black-friday-deal-finder-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=black-friday-deal-finder-01)
+[![reward](https://make.fun/badge/black-friday-deal-finder-01/xantuyz/black-friday-deal-finder-01/reward.svg)](https://make.fun/bounty/black-friday-deal-finder-01?utm_source=github&utm_medium=readme&utm_campaign=black-friday-deal-finder-01)
+
 [![make.fun](https://img.shields.io/badge/make.fun-black--friday--deal--finder--01-blue)](https://make.fun/c/black-friday-deal-finder-01)
 
 DealHound is a static deal finder for Black Friday 2026: **22 real deals** across TVs, headphones, laptops, smart home, kitchen, gaming, wearables, toys and appliances — each checked by hand on Black Friday, 27 November 2026, against the named store or a deals source that names the store.
